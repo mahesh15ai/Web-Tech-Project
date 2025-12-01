@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.body {
+  height: 100vh;
+  background: linear-gradient(90deg, blue, violet, purple);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.body .form-box {
+  height: 450px;
+  width: 450px;
+  background-color: white;
+  border-radius: 30px 0px 30px 0px;
+  position: relative;
+}
+.form-box h1 {
+  text-align: center;
+  margin-top: 20px;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+}
+.form-box input {
+  margin-left: 70px;
+  height: 35px;
+  width: 270px;
+  font-size: 20px;
+  padding-left: 20px;
+}
+.form-box input:first-child {
+  margin-top: 50px;
+}
+.form-box #passInput {
+  margin-top: 17px;
+}
+
+.form-box button {
+  position: relative;
+  top: 0px;
+  left: 150px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: purple;
+  color: white;
+  font-weight: 900;
+  padding: 12px 44px;
+}
+.form-box .password-box span {
+  font-size: 35px;
+  position: relative;
+  right: 55px;
+  top: 6px;
+}
+
+.User {
+  outline: 2px solid green;
+  border: none;
+  border-radius: 10px;
+  transition: 1s;
+}
+.UC {
+  position: absolute;
+  top: 145px;
+  left: 70px;
+  font-size: 15px;
+  color: red;
+  transition: 1s;
+}
+.pass {
+  position: absolute;
+  top: 220px;
+  left: 70px;
+  font-size: 15px;
+  color: red;
+  transition: 1s;
+}
+.Pass {
+  outline: 2px solid green;
+  border: none;
+  border-radius: 10px;
+  transition: 1s;
+}
+.msg {
+  position: absolute;
+  top: 340px;
+  left: 140px;
+  font-size: 15px;
+  color: red;
+  font-weight: 900;
+}
+#sign{
+  margin-top: 10px;
+  margin-left: 120px;
+}
+a{
+  text-decoration: none;
+}

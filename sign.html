@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./sign.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section class="body">
+      <div class="form-box">
+        <h1>Sign-In</h1>
+        <form action="">
+          <input
+            type="text"
+            placeholder="username"
+            name=""
+            id="username"
+          /><br /><br />
+          <p id="uc"></p>
+
+          <input
+            type="password"
+            placeholder="password"
+            name=""
+            id="password"
+            pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@$!%*?&]).{8,}"
+          /><br /><br />
+          <p id="pc"></p>
+
+          <input
+            type="email"
+            name=""
+            placeholder="email"
+            id="email"
+          /><br /><br />
+          <p id="ec"></p>
+
+          <input
+            type="number"
+            placeholder="contact"
+            name=""
+            id="contact"
+            pattern="[0-9]{10,10}"
+          /><br /><br />
+          <p id="cc"></p>
+
+          <button type="button" id="btn">Submit</button>
+          <p id="msg"></p>
+          <p id="p">Already Sign-In ?<a href="./index.html">Login</a></p>
+        </form>
+      </div>
+
+      <script src="./sign.js"></script>
+    </section>
+  </body>
+</html>
